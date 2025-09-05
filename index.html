@@ -9,6 +9,12 @@
     <script type="module" crossorigin src="/admin-pro/assets/index-BugFxNUi.js"></script>
     <link rel="stylesheet" crossorigin href="/admin-pro/assets/index-CVAGwLsZ.css">
   </head>
+  <script>
+  if (window.location.pathname === '/admin-pro/' || window.location.pathname === '/') {
+    window.location.href = '/login';
+  }
+</script>
+
   <body>
     <div id="root"></div>
   </body>
